@@ -1,0 +1,5 @@
+Hello world
+
+touch file_name.txt -  To make a file
+nano file_name.txt -  To create & write the file
+cat file_name.txt - To read the file
